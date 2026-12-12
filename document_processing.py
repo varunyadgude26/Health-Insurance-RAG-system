@@ -4,7 +4,6 @@ import re
 from llama_index.core import SimpleDirectoryReader
 
 class InsuranceDocumentProcessor:
-
     INSURANCE_KEYWORDS = [
         'coverage', 'deductible', 'copay', 'coinsurance', 'premium',
         'out-of-pocket', 'benefits', 'exclusions', 'limitations',
@@ -16,7 +15,6 @@ class InsuranceDocumentProcessor:
     def extract_text(self, file_path: str) -> List[Dict]:
 
         file_path = str(file_path)
-
         directory = str(Path(file_path).parent)
         file_name = Path(file_path).name
 
